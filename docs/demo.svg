@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360">
+<rect width="1100" height="360" rx="10" fill="#1e1f29"/>
+<rect width="1100" height="34" rx="10" fill="#2b2d3a"/><rect y="24" width="1100" height="10" fill="#2b2d3a"/>
+<circle cx="20" cy="17" r="6" fill="#ff5f56"/><circle cx="40" cy="17" r="6" fill="#ffbd2e"/><circle cx="60" cy="17" r="6" fill="#27c93f"/>
+<text x="550" y="22" fill="#a4b0be" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">llm-spendcap: hard USD budgets per API key (OpenAI · Anthropic · OpenRouter)</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" xml:space="preserve">
+<text x="26" y="72" fill="#8be9fd">$ spendcap status</text>
+<text x="26" y="98" fill="#a4b0be">KEY               PERIOD       SPENT    BUDGET      LEFT</text>
+<text x="26" y="122" fill="#ff9f43">frontend          day         4.8121      5.00    0.1879</text>
+<text x="26" y="146" fill="#1dd1a1">research          month      12.0410     50.00   37.9590</text>
+<text x="26" y="170" fill="#1dd1a1">agent-sandbox     day         0.4200      2.00    1.5800</text>
+<text x="26" y="206" fill="#8be9fd">$ curl -s http://localhost:8787/openai/v1/chat/completions \</text>
+<text x="26" y="228" fill="#8be9fd">    -H "Authorization: Bearer cap-frontend-7f3a9c" -d '{...}'</text>
+<text x="26" y="262" fill="#ff6b6b">HTTP/1.1 429 Too Many Requests</text>
+<text x="26" y="286" fill="#feca57">{</text>
+<text x="26" y="308" fill="#feca57">  "error": {</text>
+<text x="26" y="330" fill="#ff8787">    "message": "Budget exhausted for 'frontend': $5.0031 of $5.00 this day", "code": "budget_exceeded"</text>
+<text x="26" y="350" fill="#feca57">  }</text>
+</g></svg>
